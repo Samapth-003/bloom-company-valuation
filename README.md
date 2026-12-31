@@ -1,6 +1,6 @@
 # Bloom Company Valuation
 
-Phase 2 · Function 06 · [Open the fictional demo](https://samapth-003.github.io/bloom-terminal/?module=06)
+Phase 2 · Function 06 · [Open the fictional demo](https://samapth-003.github.io/bloom-infrastructure/?module=06)
 
 Historical multiples from the latest quote, reported equity and an assumed share count in crore. Earnings require four consecutive quarters. Losses and nonpositive equity leave the corresponding multiple blank.
 
@@ -28,4 +28,4 @@ Upstream data comes from [01](https://github.com/Samapth-003/bloom-real-time-mar
 
 The constant share count is a simplifying assumption. It is not adjusted for splits or dilution.
 
-[The integrated dashboard](https://github.com/Samapth-003/bloom-terminal) pins this package by commit. Test changes here first, update its pin, then rebuild the dashboard. Examples are fictional and for descriptive research only.
+[The integrated dashboard](https://github.com/Samapth-003/bloom-infrastructure/tree/main/terminal) includes this package. Test changes here, update the copy under `terminal/packages` and rebuild the dashboard. Examples are fictional and for descriptive research only.
